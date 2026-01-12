@@ -1,0 +1,61 @@
+.list li {
+    list-style: disc;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+ul {
+    list-style: disc;
+    margin: 20px 0 20px 20px;
+}
+
+ul li {
+    margin: 5px 0;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+p {
+    line-height: 22px;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.table td {
+    font-weight: bold;
+}
+
+p {
+    line-height: 20px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+tab.tab-pane {
+    padding: 15px;
+    border: 1px solid #ddd !important;
+    margin-top: -1px;
+}
+
+.tab-pane .img-fluid {
+    width: 100px;
+    height: 100px;
+}
+
+.tab-pane h5 {
+    font-size: 15px;
+}
+
+.bg-white.rounded.shadow-sm {
+    height: 375px;
+}
+
+.blue{
+    color: rgb(26, 26, 232);
+}
+
+.red{
+    color: red;
+}

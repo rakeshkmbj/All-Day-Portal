@@ -1,0 +1,53 @@
+<div class="modal-header">
+    <h4 class="modal-title pull-left">Login</h4>
+    <button type="button" class="close pull-right" aria-label="Close" (click)="close()">
+    <span aria-hidden="true">&times;</span>
+  </button>
+</div>
+<div class="modal-body">
+
+    <div class="login-field">
+        <form>
+
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="text" class="form-control" placeholder="Mobile Number">
+                <!-- <div *ngIf="submitted && f.mobile.errors" class="invalid-feedback">
+      <div *ngIf="f.mobile.errors.required">Mobile Number is required</div>
+      <div *ngIf="f.mobile.errors.pattern">Please, Enter 10 digit Mobile Number</div>
+  </div> -->
+            </div>
+            <div class="form-group">
+                <label for="pwd">Password:</label>
+                <input type="password" class="form-control" placeholder="Enter password" id="pwd">
+                <!-- <div *ngIf="submitted && f.password.errors" class="invalid-feedback">
+      <div *ngIf="f.password.errors.required">Password is required</div>
+      <div *ngIf="f.password.errors.pattern">Please, Enter 10 digit Mobile Number</div>
+  </div> -->
+            </div>
+            <p class="forgt-password"><label class="form-forget"><a>Forgot your password?</a></label></p>
+
+            <div class="form-group">
+                <div class="row">
+                    <div class="col-md-6">
+                        <button type="submit" class="btn custom-btn" (click)="noService()">Sign In</button>
+                    </div>
+                    <div class="col-md-6">
+                        <button type="button" class="btn custom-btn" (click)="noService()">Sign Up</button>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </form>
+    </div>
+</div>
+
+<!-- <ng-template #registerModal>
+<button type="button" class="close reg-close pull-right" aria-label="Close" (click)="modalRef.hide()">
+  <span aria-hidden="true">&times;</span>
+</button>
+<app-register></app-register>
+
+</ng-template> -->

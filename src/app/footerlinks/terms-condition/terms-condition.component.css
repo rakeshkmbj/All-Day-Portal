@@ -1,0 +1,60 @@
+.head-title {
+    margin: 20px 0;
+}
+
+ul.list {
+    list-style: lower-alpha;
+    margin-left: 15px;
+    font-size: 15px;
+    line-height: 20px;
+}
+
+h5 {
+    margin-top: 20px;
+}
+
+ul.list li {
+    padding: 5px 0;
+}
+
+ul.inner-list {
+    list-style: circle;
+    margin-left: 20px;
+}
+
+.tmc-inner {
+    overflow: auto;
+}
+
+.tmc-continue-btn {
+    text-align: center;
+    padding: 10px;
+}
+
+.tmc-continue-btn .btn {
+    min-width: 200px;
+    margin: 10px;
+    height: 50px;
+}
+
+.custom-control.custom-checkbox {
+    margin: 20px 0;
+}
+
+.custom-control-label::before {
+    position: absolute;
+    top: 0px;
+    width: 20px;
+    height: 20px;
+    background: none;
+    border: 1px solid #bd2130;
+}
+
+.custom-checkbox .custom-control-input:checked~.custom-control-label::before {
+    background-color: #bd2130;
+}
+
+.custom-control-label::after {
+    top: 2px;
+    left: 2px;
+}

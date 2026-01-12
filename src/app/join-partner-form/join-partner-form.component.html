@@ -1,0 +1,65 @@
+
+    <div class="modal-header">
+      <h4 class="modal-title pull-left">Join as an All-Day Partner</h4>
+      <button type="button" class="btn-close close pull-right" aria-label="Close" (click)="close()">
+        <span aria-hidden="true" class="visually-hidden">&times;</span>
+      </button>
+    </div>
+    <div class="modal-body">
+        <form>
+            <div class="form-group">
+              <label>Your Organization Name</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="form-group">
+                <label>Store Operational Address</label>
+                <input type="text" class="form-control">
+              </div>
+              <div class="form-group">
+                <label>Country</label>
+                <input disabled type="text" value="India" class="form-control">
+              </div>
+              <div class="form-group">
+                <label>State</label>
+                <select class="form-control">
+                    <option>Delhi</option>
+                    <option>UP</option>
+                    <option>Bihar</option>
+                  </select>
+              </div>
+              <div class="form-group">
+                <label>City</label>
+                <select class="form-control">
+                    <option>xxxx</option>
+                    <option>xxxx</option>
+                    <option>xxxx</option>
+                  </select>
+              </div>
+              <div class="form-group">
+                <label>Pin Code</label>
+                <input type="text" class="form-control">
+              </div>
+              <div class="form-group">
+                <label>GSTIN No</label>
+                <input type="text" class="form-control">
+              </div>
+              <div class="form-group">
+                <label>Business Domain</label>
+                <select class="form-control">
+                    <option>Kirana/Grocery</option>
+                    <option>Restaurant</option>
+                   
+                  </select>
+              </div>
+              <div class="form-group">
+                <label>Primary Mobile No</label>
+                <input type="text" class="form-control">
+              </div>
+              <div class="custom-control custom-checkbox">
+                <input (change)="changeCheck($event)" type="checkbox" class="custom-control-input" id="customCheck2">
+                <label class="custom-control-label" for="customCheck2">I accept <a><u>All-Days Primary Terms & Condition</u></a></label>
+              </div>
+            <button (click)="noService()" [disabled]="isContinueDisabled" type="submit" class="btn custom-btn">Submit</button>
+          </form>
+    </div>
+  

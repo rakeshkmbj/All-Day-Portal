@@ -1,0 +1,471 @@
+<section class="slider">
+
+    <ngb-carousel>
+        <ng-template ngbSlide>
+            <div class="picsum-img-wrapper">
+                <img [src]="images[0]" alt="Random first slide">
+            </div>
+            <div class="carousel-caption">
+                <h3>Do what makes you happy<br><span>All Day</span></h3>
+
+            </div>
+        </ng-template>
+        <ng-template ngbSlide>
+            <div class="picsum-img-wrapper">
+                <img [src]="images[1]" alt="Random second slide">
+            </div>
+            <div class="carousel-caption">
+                <h3>Do what makes you happy<br><span>All Day</span></h3>
+
+            </div>
+        </ng-template>
+        <ng-template ngbSlide>
+            <div class="picsum-img-wrapper">
+                <img [src]="images[2]" alt="Random third slide">
+            </div>
+            <div class="carousel-caption">
+                <h3>Do what makes you happy<br><span>All Day</span></h3>
+            </div>
+        </ng-template>
+        <ng-template ngbSlide>
+            <div class="picsum-img-wrapper">
+                <img [src]="images[3]" alt="Random third slide">
+            </div>
+            <div class="carousel-caption">
+                <h3>Do what makes you happy<br><span>All Day</span></h3>
+            </div>
+        </ng-template>
+        <ng-template ngbSlide>
+            <div class="picsum-img-wrapper">
+                <img [src]="images[4]" alt="Random third slide">
+            </div>
+            <div class="carousel-caption">
+                <h3>Do what makes you happy<br><span>All Day</span></h3>
+            </div>
+        </ng-template>
+        <ng-template ngbSlide>
+            <div class="picsum-img-wrapper">
+                <img [src]="images[5]" alt="Random third slide">
+            </div>
+            <div class="carousel-caption">
+                <h3>Do what makes you happy<br><span>All Day</span></h3>
+            </div>
+        </ng-template>
+    </ngb-carousel>
+</section>
+
+<div class="our-services padding">
+
+    <div class="container domain-slider">
+        <div class="section-title">
+            <h2 class="title">Industries We Serve</h2>
+        </div>
+        <carousel [isAnimated]="true" [itemsPerSlide]="itemsPerSlide" [singleSlideOffset]="false" [interval]="0"
+            [indicatorsByChunk]="true" [noWrap]="noWrap">
+            <slide *ngFor="let domain of domainArrayList; let index=index">
+                <img [src]="domain.domainImage" alt="image slide" style="display: block; width: 100%;">
+                <div class="carousel-caption">
+                    <h4>{{domain.domainName}}</h4>
+                </div>
+            </slide>
+        </carousel>
+    </div>
+</div>
+
+<div class="b2b-section">
+    <div class="b2b-wrapper">
+
+        <div class="b2b-left">
+            <div class="b2b-left-overlay">
+                <h1 class="overlay-title">All-Day Distribution</h1>
+                <h2 class="overlay-sub1">Revolution for …</h2>
+                <h2 class="overlay-sub2">Large Scale Distributions</h2>
+            </div>
+
+            <img src="../../assets/images/b2b-image.jpg" class="b2b-img" alt="B2B E-Commerce" />
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="b2b-right">
+            <div class="right-carousel-wrap" (mouseenter)="pauseRightCarousel()" (mouseleave)="resumeRightCarousel()">
+
+                <!-- SLIDES (MANUAL, 7 items) -->
+                <div class="right-slides">
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 0"
+                        [attr.aria-hidden]="rightActiveIndex !== 0">
+
+                        <div class="slide-content-block">
+
+                            <h2 class="main-heading">
+                                Unified Commerce Platform with Distribution First
+                            </h2>
+
+                            <h3 class="sub-heading">
+                                Empowering Digital Commerce & Channel Partners Distributions<br>
+                                For Various Industries
+                            </h3>
+
+                            <h2 class="highlight-heading">
+                                Distribution Management System for Manufacturers
+                            </h2>
+
+                            <p class="desc-text">
+                                Providing end-to-end Distribution management B2B Commerce<br>
+                                for their Distributors & retailers with integrated <strong>AI based</strong>
+                            </p>
+
+                            <div class="bullet-row">
+                                <div class="bullet-text">
+                                    <p><img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                            style="width: 15px; height: 15px;"> Secondary-Tertiary Sales & Account
+                                        Management</p>
+                                    <p><img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                            style="width: 15px; height: 15px;"> Distributors / Retailers Ordering</p>
+                                    <p><img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                            style="width: 15px; height: 15px;"> Sales Force Ordering System</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 1"
+                        [attr.aria-hidden]="rightActiveIndex !== 1">
+                        <img class="b2b-slide-img" src="../../assets/images/slide1.jpg" alt="slide 1 demo">
+                    </div>
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 2"
+                        [attr.aria-hidden]="rightActiveIndex !== 2">
+                        <img class="b2b-slide-img" src="../../assets/images/slide2.jpg" alt="slide 2 demo">
+                    </div>
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 3"
+                        [attr.aria-hidden]="rightActiveIndex !== 3">
+                        <img class="b2b-slide-img" src="../../assets/images/slide3.jpg" alt="slide 3 demo">
+                    </div>
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 4"
+                        [attr.aria-hidden]="rightActiveIndex !== 4">
+                        <img class="b2b-slide-img" src="../../assets/images/slide4.jpg" alt="slide 5 demo">
+                    </div>
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 5"
+                        [attr.aria-hidden]="rightActiveIndex !== 5">
+                        <img class="b2b-slide-img" src="../../assets/images/slide5.jpg" alt="slide 4 demo">
+                    </div>
+
+                    <div class="right-slide" [class.active]="rightActiveIndex === 6"
+                        [attr.aria-hidden]="rightActiveIndex !== 6">
+                        <img class="b2b-slide-img" src="../../assets/images/slide6.jpg" alt="slide 6 demo">
+                    </div>
+
+                </div> <!-- /.right-slides -->
+
+                <!-- INDICATORS (MANUAL, 7 buttons) -->
+                <div class="dash-indicators" role="tablist" aria-label="Slides">
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 0" (click)="goToRight(0)"
+                        aria-label="Slide 1"></button>
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 1" (click)="goToRight(1)"
+                        aria-label="Slide 2"></button>
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 2" (click)="goToRight(2)"
+                        aria-label="Slide 3"></button>
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 3" (click)="goToRight(3)"
+                        aria-label="Slide 4"></button>
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 4" (click)="goToRight(4)"
+                        aria-label="Slide 5"></button>
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 5" (click)="goToRight(5)"
+                        aria-label="Slide 6"></button>
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 6" (click)="goToRight(6)"
+                        aria-label="Slide 7"></button>
+                </div>
+
+                <div class="slide-below-text">
+                    <div *ngIf="rightActiveIndex === 0" class="b2b-slide-caption">B2B & Large Scale Distribution amde
+                        simple</div>
+                    <div *ngIf="rightActiveIndex === 1" class="b2b-slide-caption">First DMS Platform with Video OTT
+                        Business Channel</div>
+                    <div *ngIf="rightActiveIndex === 2" class="b2b-slide-caption">Manufacturer Brand Mobile app along
+                        with Back-office platform</div>
+                    <div *ngIf="rightActiveIndex === 3" class="b2b-slide-caption">Empower you to create
+                        secondary-tertiary channel network</div>
+                    <div *ngIf="rightActiveIndex === 4" class="b2b-slide-caption">Provide various types of discounts for
+                        channel networks</div>
+                    <div *ngIf="rightActiveIndex === 5" class="b2b-slide-caption">Order routing workflow for distributed
+                        delivery</div>
+                    <div *ngIf="rightActiveIndex === 6" class="b2b-slide-caption">Any time Analysis for Channel Networks
+                        Payables/Recievebles</div>
+                </div>
+
+                <div class="slide-below-heading">
+                    <div class="main-heading">ALL-DAY Distribution</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<section class="partner-store padding">
+    <div class="container">
+        <div class="section-title">
+            <h2 class="title">All-Day MarketPlace Popular Stores</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-2 text-center">
+                <div class="box">
+                    <img class="avatar avatar-lg avatar-4x3" src="./assets/images/p_1.jpg" alt="Logo">
+                    <p class="store-name">Guru Nanak Groceries</p>
+                </div>
+            </div>
+            <!-- End Col -->
+
+            <div class="col-md-2 text-center">
+                <div class="box">
+                    <img class="avatar avatar-lg avatar-4x3" src="./assets/images/p_2.jpg" alt="Logo">
+                    <p class="store-name">All Day Cafe</p>
+                </div>
+            </div>
+            <!-- End Col -->
+
+            <div class="col-md-2 text-center">
+                <div class="box">
+                    <img class="avatar avatar-lg avatar-4x3" src="./assets/images/p_3.jpg" alt="Logo">
+                    <p class="store-name">Dolmo Aunty Momos</p>
+                </div>
+            </div>
+            <!-- End Col -->
+
+            <div class="col-md-2 text-center">
+                <div class="box">
+                    <img class="avatar avatar-lg avatar-4x3" src="./assets/images/p_5.jpg" alt="Logo">
+                    <p class="store-name">My Burger Eats</p>
+                </div>
+            </div>
+            <!-- End Col -->
+
+            <div class="col-md-2 text-center">
+                <div class="box">
+                    <img class="avatar avatar-lg avatar-4x3" src="./assets/images/p_6.jpg" alt="Logo">
+                    <p class="store-name">Sindhi Dryfruits</p>
+                </div>
+            </div>
+            <!-- End Col -->
+            <div class="col-md-2 text-center">
+                <div class="box">
+                    <img class="avatar avatar-lg avatar-4x3" src="./assets/images/p_4.jpg" alt="Logo">
+                    <p class="store-name">Neigbourhood Kirana</p>
+                </div>
+            </div>
+            <!-- End Col -->
+        </div>
+    </div>
+
+
+</section>
+
+<div class="b2b-section">
+    <div class="b2b-wrapper">
+
+        <!-- LEFT IMAGE -->
+        <div class="b2b-left">
+            <img src="../../assets/images/mdr-connect-background.jpg" class="b2b-img" alt="mdr-connect-background" />
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="b2b-right">
+            <div class="right-carousel-wrap" (mouseenter)="pauseRightCarousel()" (mouseleave)="resumeRightCarousel()">
+
+                <!-- SLIDES -->
+                <div class="right-slides">
+
+                    <!-- SLIDE 1 : ORIGINAL CONTENT (UNCHANGED) -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 0"
+                        [attr.aria-hidden]="rightActiveIndex !== 0">
+
+                        <div class="slide-content-block">
+
+                            <h3 class="sub-heading">
+                                Integrated Organization-2-Organization Business Networking &<br>
+                                e-Business Platform with a mission
+                            </h3>
+
+                            <p class="desc-text">
+                                <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                    style="width: 18px; height: 18px; margin-right:5px;">
+                                To provide access to Markets for MSMEs / SMEs / Big Enterprises<br>
+                                with the aim of economic developments & empowerment
+                            </p>
+
+                            <h2 class="highlight-heading">
+                                Connecting Manufacturers, Distributors, Retailers, Service Providers<br>
+                                along with Direct Sellers & Buyers
+                            </h2>
+
+                            <p class="desc-text">
+                                Providing them<br>
+                                Visibility, Business Networking, Digital Marketing and<br>
+                                e-Business with secured payment infrastructure
+                            </p>
+
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 2 : IMAGE ONLY -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 1"
+                        [attr.aria-hidden]="rightActiveIndex !== 1">
+                        <img class="b2b-slide-img" src="../../assets/images/mdr-slide1.jpg" alt="MDR Slide 1">
+                    </div>
+
+                    <!-- SLIDE 3 : IMAGE ONLY -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 2"
+                        [attr.aria-hidden]="rightActiveIndex !== 2">
+                        <img class="b2b-slide-img" src="../../assets/images/mdr-slide2.jpg" alt="MDR Slide 2">
+                    </div>
+
+                    <!-- SLIDE 4 : IMAGE ONLY -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 3"
+                        [attr.aria-hidden]="rightActiveIndex !== 3">
+                        <img class="b2b-slide-img" src="../../assets/images/mdr-slide3.jpg" alt="MDR Slide 3">
+                    </div>
+
+                    <!-- SLIDE 5 : CONTENT (Tangible Benefits) -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 4"
+                        [attr.aria-hidden]="rightActiveIndex !== 4">
+
+                        <div class="slide-content-block">
+
+                            <ul class="desc-text2" style="list-style: none; padding-left: 0;">
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Visibility & Brand Growth
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Channel Network Creation
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Growth Based on Digital Marketing
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    24x7 E-Business Platform
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Secured & Safe Payments via Escrow
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Supply-Chain & Order Fulfillment
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Fact based Digital Organization Culture
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Expanded Market Reach
+                                </li>
+
+                                <li>
+                                    <img src="../../assets/images/check-icon.png" alt="check" class="check-icon"
+                                        style="width: 18px; height: 18px; margin-right:8px;">
+                                    Revenue Growth
+                                </li>
+
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    <!-- SLIDE 6 : IMAGE ONLY -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 5"
+                        [attr.aria-hidden]="rightActiveIndex !== 5">
+                        <img class="b2b-slide-img" src="../../assets/images/mdr-slide5.jpg" alt="MDR Slide 3">
+                    </div>
+
+                    <!-- SLIDE 7 : IMAGE ONLY -->
+                    <div class="right-slide" [class.active]="rightActiveIndex === 6"
+                        [attr.aria-hidden]="rightActiveIndex !== 6">
+                        <img class="b2b-slide-img" src="../../assets/images/mdr-slide6.jpg" alt="MDR Slide 4">
+                    </div>
+
+                </div>
+
+                <!-- INDICATORS -->
+                <div class="dash-indicators" role="tablist" aria-label="Slides">
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 0" (click)="goToRight(0)"
+                        aria-label="Slide 1"></button>
+
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 1" (click)="goToRight(1)"
+                        aria-label="Slide 2"></button>
+
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 2" (click)="goToRight(2)"
+                        aria-label="Slide 3"></button>
+
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 3" (click)="goToRight(3)"
+                        aria-label="Slide 4"></button>
+
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 4" (click)="goToRight(4)"
+                        aria-label="Slide 5"></button>
+
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 5" (click)="goToRight(5)"
+                        aria-label="Slide 4"></button>
+
+                    <button class="dash-btn" [class.active]="rightActiveIndex === 6" (click)="goToRight(6)"
+                        aria-label="Slide 5"></button>
+                </div>
+
+                <!-- BELOW TEXT -->
+                <div class="slide-below-text">
+                    <div *ngIf="rightActiveIndex === 0" class="b2b-slide-caption">
+                        India's First Indigenous O2O Business Networking with e-Business
+                    </div>
+                    <div *ngIf="rightActiveIndex === 1" class="b2b-slide-caption">
+                        Build, Market and Automate your Business in Single Platform
+                    </div>
+                    <div *ngIf="rightActiveIndex === 2" class="b2b-slide-caption">
+                        MDR-Connect Eco-Solution with backend application
+                    </div>
+                    <div *ngIf="rightActiveIndex === 3" class="b2b-slide-caption">
+                        India's first Organization-2-Organization Networking
+                    </div>
+                    <div *ngIf="rightActiveIndex === 4" class="b2b-slide-caption">
+                        Tangible Benefits for a Member Organization
+                    </div>
+                    <div *ngIf="rightActiveIndex === 5" class="b2b-slide-caption">
+                        Complete 360 Degree Organization Profile
+                    </div>
+                    <div *ngIf="rightActiveIndex === 6" class="b2b-slide-caption">
+                        Digital Marketing Management
+                    </div>
+                </div>
+
+                <div class="slide-below-heading">
+                    <div class="main-heading">MDR-Connect Platform</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

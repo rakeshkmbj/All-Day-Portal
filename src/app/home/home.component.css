@@ -1,0 +1,904 @@
+.our-services section {
+    text-align: center;
+    border-radius: 5px;
+    background: #fff;
+    box-shadow: 0 0 5px #eee;
+    position: relative;
+}
+
+.domain-slider .carousel-caption {
+    color: #333;
+}
+
+.domain-slider .carousel-item img {
+    width: 100%;
+    height: 160px;
+}
+
+.domain-slider .carousel-caption {
+    right: 5%;
+    vertical-align: middle;
+    bottom: 20px;
+    left: 5%;
+}
+
+.our-services h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.gray-scale-frame .content {
+    padding-bottom: 10px;
+}
+
+.our-services span {
+    font-size: 16px;
+}
+
+.digital-transformation {
+    padding: 40px;
+    background: #343a40;
+}
+
+.digital-transformation h2 {
+    padding-top: 25px;
+    color: #fff;
+    font-size: 22px;
+}
+
+.dtps-provider {
+    text-align: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.dtps-provider h5 {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 32px 0;
+    margin: 0;
+    text-align: left;
+}
+
+.dtps-provider p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.dtps-provider span {
+    line-height: 16px;
+    display: inline-block;
+    font-weight: 600;
+    margin-top: 5px;
+    color: #fff;
+}
+
+.learnmore {
+    text-align: right;
+    padding-top: 30px;
+}
+
+.learn-more-btn {
+    padding: 12px 35px;
+    font-size: 18px;
+    font-weight: 600;
+    background: #f57921;
+    border-color: #f57921;
+}
+
+section.star-performers {
+    padding: 30px 15px;
+}
+
+.padding {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+h1.title {
+    font-size: 25px;
+    margin-bottom: 0px;
+    position: relative;
+}
+
+.section-title small {
+    font-size: 18px;
+    color: #ed1c24;
+    line-height: 20px;
+    display: block;
+}
+
+.product-items .col-sm-3 {
+    margin-bottom: 20px;
+}
+
+.partner-store h3 {
+    font-size: 14px;
+    color: #fff;
+    padding: 12px;
+    margin: 0;
+}
+
+.store-details {
+    background: #fff;
+    padding-left: 0;
+    padding-right: 0;
+    height: 100px;
+    border-radius: 5px;
+}
+
+.store-name {
+    font-size: 15px;
+    text-align: center;
+    margin: 0;
+    font-weight: 600;
+    line-height: 16px;
+}
+
+.store-details .img {
+    float: left;
+    margin: 0 5px;
+}
+
+.store-details img {
+    max-width: 100px;
+}
+
+.store-items {
+    float: left;
+    margin: 10px;
+}
+
+span.dis-coupon {
+    display: block;
+    font-size: 13px;
+    padding: 10px 0;
+}
+
+.dis-coupon label {
+    text-decoration: underline;
+}
+
+.carousel-caption {
+    left: 20%;
+}
+
+.carousel-caption p {
+    position: absolute;
+    top: -100%;
+    right: -20%;
+    font-size: 25px;
+    line-height: 28px;
+    background: rgba(0, 0, 0, .2);
+    padding: 20px 30px;
+    border-radius: 4px;
+    font-family: serif;
+}
+
+button.btn.btn-primary.custom-btn.shop-btn {
+    display: inline-block;
+    width: 350px;
+    font-size: 18px;
+}
+
+section.offer-day {
+    background: #607d8b1a;
+    padding-bottom: 40px;
+    padding-top: 40px;
+}
+
+span.img {
+    padding: 5px;
+    display: block;
+}
+
+.img img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.offer-day h1 {
+    position: relative;
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+
+.item-name {
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.item-box {
+    background: #fff;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.offer-day h1 img {
+    max-width: 60px;
+    margin-right: 10px;
+}
+
+span.free-delivery {
+    font-size: 14px;
+    position: absolute;
+    left: 70px;
+    top: 55px;
+}
+
+button.btn.shop-today-btn {
+    float: right;
+    background: #ff9600;
+    padding: 10px 50px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.slider .carousel-caption h3 {
+    font-size: 40px;
+    line-height: 45px;
+    font-weight: 500;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.offer-day img {
+    width: 100%;
+    max-width: 150px;
+    margin: 0 auto;
+    display: block;
+    min-height: 150px;
+    padding: 10px;
+}
+
+.product-items img {
+    width: 100%;
+}
+
+.mobile-msg.alert-info {
+    font-size: 12px;
+    padding: 10px;
+    margin: 4px 0;
+    border-radius: 3px;
+}
+
+.partner-store img {
+    width: 100%;
+    max-width: 120px;
+}
+
+.partner-store .box {
+    background: #fff;
+    padding: 10px;
+    max-height: 180px;
+    min-height: 180px;
+}
+
+@media (max-width: 768px) {
+    .carousel-caption {
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    .carousel-caption h3 {
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 20px;
+        text-align: center;
+        margin: 0;
+    }
+
+    .carousel-caption h3 span {
+        padding-left: 0;
+    }
+
+    .padding {
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .section-title h2 {
+        font-size: 28px !important;
+        line-height: 32px !important;
+    }
+
+    section.shop-today-special .container {
+        padding: 0;
+    }
+}
+
+slide.item.carousel-item {
+    margin: 5px;
+    background: #fff;
+    min-height: 275px;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+section.shop-today-special {
+    padding: 50px 0 70px;
+    background: #ed1c24;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    line-height: 44px;
+    text-align: center;
+}
+
+section.shop-today-special .section-title h2 {
+    color: #fff;
+}
+
+section.shop-today-special .upto-off {
+    margin: 0;
+    font-size: 13px;
+    color: #ee313d;
+}
+
+i.lnr.lnr-home {
+    font-weight: 600;
+}
+
+
+/* Full section */
+.b2b-section {
+    width: 100%;
+    background: #2f3338;
+    padding: 0;
+    margin: 0;
+}
+
+/* Main wrapper: controls the two halves */
+.b2b-wrapper {
+    display: flex;
+    width: 100%;
+    height: 500px;
+    /* same height as your screenshot */
+    padding: 0;
+    margin: 0;
+}
+
+/* LEFT SIDE */
+.b2b-left {
+    width: 50%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.b2b-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* RIGHT SIDE */
+.b2b-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.b2b-content {
+    padding: 40px;
+    color: #fff;
+}
+
+/* TEXT STYLES */
+.b2b-description {
+    text-transform: uppercase;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #d9d9d9;
+}
+
+.divider {
+    width: 160px;
+    height: 2px;
+    background: #a9a9a9;
+    margin: 25px 0;
+}
+
+.b2b-title {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.b2b-platform {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+    .b2b-wrapper {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .b2b-left,
+    .b2b-right {
+        width: 100%;
+        height: auto;
+    }
+
+    .b2b-img {
+        height: auto;
+    }
+
+    .b2b-content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .divider {
+        margin: 15px auto;
+    }
+}
+
+/* wrapper */
+.right-carousel-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* slides container */
+.right-slides {
+    position: relative;
+    width: 100%;
+    min-height: 240px;
+    /* controls slide area height (adjust as needed) */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* each slide: absolute stacked, only .active is visible */
+.right-slide {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    color: #fff;
+    font-size: 22px;
+    line-height: 1.6;
+    text-transform: uppercase;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 420ms ease, transform 420ms ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    /* not focusable when hidden */
+}
+
+/* active slide visible */
+.right-slide.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+
+/* keyboard focus ring */
+.dash-btn:focus {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.06);
+}
+
+/* responsive: smaller text & dashes on mobile */
+@media (max-width: 480px) {
+    .right-slide {
+        font-size: 16px;
+        padding: 14px;
+        min-height: 120px;
+    }
+
+    .dash-btn {
+        width: 26px;
+        height: 3px;
+    }
+
+    .dash-btn.active {
+        width: 34px;
+    }
+}
+
+
+/* dashed indicators area under slides */
+.dash-indicators {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+/* each dash button - NOW SMALLER AND RECTANGLE */
+.dash-btn {
+    width: 28px;
+    /* reduced width */
+    height: 2px;
+    /* reduced height */
+    background: rgba(255, 255, 255, 0.35);
+    border-radius: 0;
+    /* <-- REMOVE ROUNDED CORNERS */
+    border: none;
+    cursor: pointer;
+    transition: 0.15s ease;
+}
+
+/* active indicator */
+.dash-btn.active {
+    width: 34px;
+    /* slightly wider when active */
+    height: 3px;
+    background: white;
+}
+
+/* wrapper */
+.right-carousel-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* slides container */
+.right-slides {
+    position: relative;
+    width: 100%;
+    min-height: 320px;
+    /* big image area; adjust to match your layout */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* each slide stacked absolutely, only .active visible */
+.right-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 24px;
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 420ms ease, transform 420ms ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+}
+
+/* visible */
+.right-slide.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* image styling inside each slide */
+.b2b-slide-img {
+    width: 100%;
+    max-width: 100%;
+    max-height: 300px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    margin-bottom: 18px;
+    box-shadow: none;
+    border: none;
+}
+
+/* caption under image (optional) */
+.b2b-slide-caption {
+    color: #ffffff;
+    font-size: 20px;
+    text-align: center;
+    text-transform: none;
+    /* you can make uppercase if needed */
+    max-width: 900px;
+}
+
+/* INDICATORS: smaller rectangles, NO rounded corners */
+.dash-indicators {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 16px;
+    width: 100%;
+}
+
+/* rectangular indicator */
+.dash-btn {
+    width: 28px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.28);
+    border: none;
+    cursor: pointer;
+    border-radius: 0;
+    /* no rounding */
+    transition: all .14s ease;
+}
+
+/* active indicator */
+.dash-btn.active {
+    width: 36px;
+    height: 3px;
+    background: #ffffff;
+}
+
+/* focus ring for accessibility */
+.dash-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.06);
+}
+
+/* responsive tweaks */
+@media (max-width: 992px) {
+    .b2b-slide-img {
+        width: calc(100% - 120px);
+        max-width: 560px;
+    }
+
+    .b2b-slide-caption {
+        font-size: 18px;
+    }
+
+    .right-slides {
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 576px) {
+    .b2b-slide-img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .b2b-slide-caption {
+        font-size: 15px;
+        padding: 0 8px;
+    }
+
+    .dash-btn {
+        width: 22px;
+        height: 2px;
+    }
+
+    .dash-btn.active {
+        width: 28px;
+        height: 3px;
+    }
+
+    .right-slides {
+        min-height: 180px;
+    }
+}
+
+/* Fix right side height issue */
+.b2b-right {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    overflow: visible !important;
+    /* <-- FIX: allow inner content to scroll */
+}
+
+/* Wrapper */
+.slide-content-block {
+    padding: 8px 18px;
+    color: #fff;
+    text-align: center;
+    width: 100%;
+    line-height: 1.22;
+    box-sizing: border-box;
+}
+
+/* Main heading */
+.main-heading {
+    font-size: 22px;
+    /* ↓ from 26px */
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.main-heading-mdr {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+
+/* Subheading */
+.sub-heading {
+    font-size: 17px;
+    /* ↓ from 18px */
+    font-weight: 500;
+    margin-bottom: 10px;
+    line-height: 1.28;
+}
+
+/* Yellow highlighted heading */
+.highlight-heading {
+    font-size: 22px;
+    /* ↓ from 24px */
+    font-weight: 700;
+    color: #ffee00;
+    margin-bottom: 12px;
+}
+
+/* Description text */
+.desc-text {
+    font-size: 16px;
+    /* ↓ from 17px */
+    margin-bottom: 12px;
+    line-height: 1.28;
+}
+
+.desc-text2 {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* Bullet wrapper */
+.bullet-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 6px;
+}
+
+/* Bullet text stays left aligned */
+.bullet-text {
+    text-align: left !important;
+}
+
+.bullet-text p {
+    font-size: 16px;
+    /* ↓ from 17px */
+    font-weight: 600;
+    margin: 2px 0;
+    line-height: 1.22;
+}
+
+.slide-below-text {
+    margin-top: 20px;
+}
+
+.slide-below-heading {
+    margin-top: 10px;
+    color: white;
+}
+
+.b2b-left {
+    position: relative;
+}
+
+.b2b-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Overlay text container */
+.b2b-left-overlay {
+    position: absolute;
+    top: 20px;
+    /* adjust to match your screenshot */
+    left: 30px;
+    /* adjust to move horizontally */
+    z-index: 3;
+    color: #ff7a00;
+    /* orange color */
+}
+
+/* Main heading */
+.overlay-title {
+    font-size: 64px;
+    /* big size like screenshot */
+    font-weight: 700;
+    margin: 0;
+    color: #ff7a00;
+}
+
+/* Subtitle lines */
+.overlay-sub1 {
+    padding-left: 20px;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 5px 0;
+    color: #ff7a00;
+}
+
+/* Subtitle lines */
+.overlay-sub2 {
+    padding-left: 200px;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 5px 0;
+    color: #ff7a00;
+}
+
+/* Center aligned block */
+.slide-content-block {
+  padding: 10px 20px;
+  color: #fff;
+  text-align: center;
+  width: 100%;
+  line-height: 1.25;
+}
+
+/* Main bold heading */
+.main-heading {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+/* Subheading text */
+.sub-heading {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+/* Yellow highlight heading */
+.highlight-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffeb3b;
+  margin: 15px 0;
+  line-height: 1.35;
+}
+
+/* Description text */
+.desc-text {
+  font-size: 17px;
+  font-weight: 500;
+  margin: 10px 0;
+  line-height: 1.35;
+}
+
+/* Check icon */
+.check-icon {
+  vertical-align: middle;
+}

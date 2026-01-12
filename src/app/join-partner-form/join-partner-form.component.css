@@ -1,0 +1,22 @@
+
+.custom-control.custom-checkbox {
+    margin: 20px 0;
+}
+
+.custom-control-label::before {
+    position: absolute;
+    top: 0px;
+    width: 20px;
+    height: 20px;
+    background: none;
+    border: 1px solid #bd2130;
+}
+
+.custom-checkbox .custom-control-input:checked~.custom-control-label::before {
+    background-color: #bd2130;
+}
+
+.custom-control-label::after {
+    top: 2px;
+    left: 2px;
+}

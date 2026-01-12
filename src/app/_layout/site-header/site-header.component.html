@@ -1,0 +1,68 @@
+<div class="header top-header" [class.fixed]="navFixed">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-1 logo">
+                <img src="../../../assets/images/logo.jpg" />
+            </div>
+            <div class="col-md-7">
+                <div class="col-md-12">
+                    <form class="form-inline search-field">
+                        <input class="form-control" placeholder="What can we help you find today?">
+                        <button class="btn" type="button"><i class="lnr lnr-magnifier"></i></button>
+                    </form>
+                </div>
+                <button (click)="activeMobile = !activeMobile" class="navbar-toggler" type="button">
+        <span class="lnr lnr-menu"></span>
+      </button>
+
+            </div>
+            <div class="col-md-4 navbar-expand-lg ">
+                <ul class="navbar-nav navbar navbar-right">
+                    <li class="nav-item">
+                        <a (click)="openLoginModal()" class="nav-link"><i class="lnr lnr-user"></i>Customer Login</a>
+                    </li>
+                    <li class="nav-item join-item">
+                        <a (click)="onScrollTop()" routerLink="tmc" class="nav-link"><i class="lnr lnr-user"></i><i class="lnr lnr-plus-circle"></i>Join as a Partner</a>
+                    </li>
+                    <li class="nav-item">
+                        <a (click)="openLoginModal()" class="nav-link"><i class="lnr lnr-users"></i>Partner Login</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="navigation bg-light">
+    <div class="navbar-expand-lg navbar-light container">
+        <nav class="navbar pl-0">
+
+            <div class="navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item home-item">
+                        <a (click)="activeMobile = !activeMobile" routerLink="/home" routerLinkActive="active" class="nav-link"><i class="lnr lnr-home"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a routerLink="/goallday" routerLinkActive="active" class="nav-link">Why go with All-Day</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a routerLink="/aboutus" routerLinkActive="active" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a routerLink="/productPricing" routerLinkActive="active" class="nav-link">Products & Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a routerLink="/shoppenationEnterpricesPlatform" routerLinkActive="active" class="nav-link">Shoppenation Enterprices Platform</a>
+                    </li>
+                    <li class="nav-item">
+                        <a routerLink="/allDayPhygitalMobileEnv" routerLinkActive="active" class="nav-link">All-Day Phygital Mobile Environment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a routerLink="/adConnectTvOnCloud" routerLinkActive="active" class="nav-link">AD-Connect TV on Cloud</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+</div>

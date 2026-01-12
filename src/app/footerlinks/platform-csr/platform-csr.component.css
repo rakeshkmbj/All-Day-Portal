@@ -1,0 +1,23 @@
+.head-title {
+    margin: 20px 0;
+}
+
+ul.list {
+    list-style: lower-alpha;
+    margin-left: 15px;
+    font-size: 15px;
+    line-height: 20px;
+}
+
+h5 {
+    margin-top: 20px;
+}
+
+ul.list li {
+    padding: 5px 0;
+}
+
+ul.inner-list {
+    list-style: circle;
+    margin-left: 20px;
+}
